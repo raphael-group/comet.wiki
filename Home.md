@@ -1,6 +1,6 @@
 Welcome to the CoMEt wiki!
 
-You can find how to perform CoMEt on your mutation datasets in this wiki. See pages [[USAGE|usage-page]] and [[EXAMPLES|example-page]] for more details. Before you perform CoMEt, please see the following about requirements and installation instructions.
+You can find how to perform CoMEt on your mutation datasets in this wiki. See pages [[USAGE|Usage]] and [[EXAMPLES|example-page]] for more details. Before you perform CoMEt, please see the following about requirements and installation instructions.
 
 ***
 
