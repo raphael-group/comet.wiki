@@ -13,7 +13,7 @@ We provide example data in `example_datasets/`.
 
 ### Parameters ###
 
-We have three different sets of parameters in CoMEt: Input, Sampling, Pipeline, and General parameters.
+We have three different sets of parameters in CoMEt: input, sampling, pipeline, subtype/core event, and general parameters.
 
 1. Input parameters:
   * **-m**, **--mutation_matrix**: Alteration matrix, the file name/path for alteration matrix.
@@ -36,7 +36,11 @@ We have three different sets of parameters in CoMEt: Input, Sampling, Pipeline, 
   * **--nt**: Maximum co-occurrence cutoff to perform exact test.
   * **-tv**, **--total_distance**: Stop condition of convergence (total distance).
 
-4. General parameters:
+4. Subtypes / Core events:
+  * **-sub**, **--subtype**: File with a list of relations between patient to subtype separated by a tab.
+  * **-ce**, **--core_events**: File with a list of core events for performing subtype-comet.
+
+5. General parameters:
   * **-o**, **--output_prefix**: Output prefix.
   * **-v, --verbose**: Flag verbose output.
   * **--seed**: The seed of the pseudo random number generator
